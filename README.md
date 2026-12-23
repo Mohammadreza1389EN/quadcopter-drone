@@ -32,19 +32,19 @@ The project also includes a custom-designed frame, 3D-printed using ABS filament
 
 ## ⚙️ Hardware Specifications
 
-| Component | Specification |
-|---|---|
-| Flight Controller | ATmega2560 |
-| Wireless Module | ESP8266 |
-| IMU | MPU6050 (6-axis) |
-| Motors | 4 × Brushless 1000KV |
-| ESCs | 30A |
-| Propellers | 9.5-inch |
-| Battery | 3S LiPo, 2200mAh, 35C |
-| Frame | 3D-printed ABS |
-| Dimensions | 49 × 49 cm |
-| Final Weight | 1103g |
-| Navigation | GPS (basic accuracy) |
+| Category | Component | Specification |
+|:---|:---|:---|
+| **Flight Control** | Main Controller | ATmega2560 |
+| **Communication** | Wi-Fi Module | ESP8266 |
+| **Sensors** | IMU | MPU6050 (6-Axis Gyroscope & Accelerometer) |
+| **Propulsion** | Motors | 4 × Brushless 1000KV |
+| **Propulsion** | ESCs | 30A Brushless ESCs |
+| **Propulsion** | Propellers | 9.5-inch |
+| **Power System** | Battery | 3S LiPo, 2200mAh, 35C |
+| **Structure** | Frame Material | 3D-Printed ABS |
+| **Dimensions** | Frame Size | 49 × 49 cm |
+| **Weight** | Final Weight | 1103g |
+| **Navigation** | GPS | Basic Positioning Accuracy |
 
 ## 🧠 System Architecture
 
